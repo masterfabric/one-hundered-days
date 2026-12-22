@@ -4,7 +4,7 @@ The commit type can include the following:
 - [ ] fix – a bug fix has occurred
 - [ ] chore – changes that do not relate to a fix or feature and don't modify src or test files (for example updating dependencies)
 - [ ] refactor – refactored code that neither fixes a bug nor adds a feature
-- [ ] docs – updates to documentation such as a the README or other markdown files
+- [ ] docs – updates to documentation such as the README or other markdown files
 - [ ] style – changes that do not affect the meaning of the code, likely related to code formatting such as white-space, missing semi-colons, and so on.
 - [ ] test – including new or correcting previous tests
 - [ ] perf – performance improvements
@@ -18,6 +18,6 @@ The commit type can include the following:
 - [ ] move – when moving a file, function, method, variable, and so on
 - [ ] copy – when copying a file, function, method, variable, and so on
 - [ ] security – in case of vulnerabilities
-- [ ] hotfix – a bug hot fix has occurred
+- [ ] hotfix – a bug hotfix has occurred
 
 - signed by the author @gurkanfikretgunak
